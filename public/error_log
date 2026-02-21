@@ -1,0 +1,1 @@
+[29-Nov-2024 09:14:21 UTC] PHP Fatal error:  Access level to App\Models\phone_number::$timestamps must be public (as in class Illuminate\Database\Eloquent\Model) in /home/kozlmwpj/api.telecallingcrm.com/app/Models/phone_number.php on line 8
